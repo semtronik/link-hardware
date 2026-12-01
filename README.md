@@ -107,15 +107,15 @@ validated, so what is in `outputs/` on `main` always describes the sources
 next to it. Work in progress lives on branches, where that guarantee does not
 hold.
 
-Published releases carry the same files, attached to the freeze tag:
+Each freeze is marked by a tag:
 
 ```
 link-base-brd/v0.2.0
 link-mod-lr-brd/v0.2.0
 ```
 
-Fab-branded exports (vendor plugin folders) are never committed and never
-released: releases stay fab-agnostic.
+Fab-branded exports (vendor plugin folders) are never committed: outputs stay
+fab-agnostic.
 
 ## License
 
